@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+venv310/
+
+# Data & models
+data/
+*.h5
+*.tflite
+*.ckpt
+*.pb
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/config
+.vscode/
+.idea/
+
+
