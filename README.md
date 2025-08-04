@@ -1,29 +1,24 @@
-# Real-Time Sign Language Detection Machine Learning Project
+# Sign-to-Speech Converter 🤟🗣️
 
-Welcome to the **Real-Time Sign Language Detection** project! This end-to-end machine learning tutorial will guide you through building a model that can detect and recognize sign language gestures in real-time. This project utilizes computer vision techniques and deep learning to enable real-time hand gesture detection, making it a valuable tool for accessibility and communication.
+A real-time sign language recognition system that detects hand gestures using a webcam and converts them into speech using `pyttsx3`.
 
-![Sign Language Detection Preview](https://github.com/pianalytix/Real-Time-Sign-Language-Detection-Complete-Machine-Learning-Project-Tutorial/blob/main/Sign%20Lang.png?raw=true)
+## 📦 Features
 
-## Project Overview
+- Real-time webcam-based hand gesture detection
+- Trained with custom sign gestures like "Hi", "Hello", "Thanks", etc.
+- Converts recognized signs to spoken words
+- Built using MediaPipe, TensorFlow, OpenCV, and pyttsx3
 
-In this project, you will learn how to:
-- Collect, preprocess, and augment hand gesture data for model training.
-- Build and train a deep learning model for recognizing different sign language gestures.
-- Implement real-time video processing to detect and classify hand gestures as they happen.
+## 🧠 Model
 
-The project includes:
-- **Data Processing Pipelines** to handle image data and augmentations.
-- **Model Training** using convolutional neural networks (CNN) for gesture classification.
-- **Real-Time Detection** that processes video input to classify gestures on the fly.
+- Input: 21 hand landmarks over 30 frames
+- Output: 10 custom gestures
+- Model: Trained using a sequential LSTM model
 
-## Watch the Full Tutorial
+## 🚀 How to Run
 
-For a complete, step-by-step tutorial, watch the project video on YouTube:
-
-[Watch on YouTube: Real-Time Sign Language Detection](https://youtu.be/ZqYNGUXSrRc?si=CyPLM1Y2L_j6DrZA)
-
-## Getting Started
-
-Clone or fork this repository to follow along with the tutorial. This project is designed for anyone interested in machine learning, computer vision, and real-time video processing. 
-
-For any questions or issues, feel free to open an issue in this repository. Happy coding!
+```bash
+git clone https://github.com/22A91A61E1/sign-to-speech-converter.git
+cd sign-to-speech-converter
+pip install -r requirements.txt
+python app.py
